@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Hamburger Menu</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial;
+        }
+
+        nav{
+            background-color:darkblue;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 20px;
+        }
+
+        .logo{
+            margin:0;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:none;
+            flex-direction:column;
+            position:absolute;
+            top:60px;
+            right:0;
+            background-color:darkblue;
+            width:200px;
+            padding:20px;
+        }
+
+        .nav-links li{
+            margin:10px 0;
+        }
+
+        .nav-links li a{
+            color:white;
+            text-decoration:none;
+        }
+
+        .nav-links.active{
+            display:flex;
+        }
+
+        .hamburger{
+            font-size:30px;
+            cursor:pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<nav>
+
+    <h2 class="logo">
+        MyWebsite
+    </h2>
+
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#">About</a></li>
+
+        <li><a href="#">Services</a></li>
+
+        <li><a href="#">Contact</a></li>
+
+    </ul>
+
+    <div class="hamburger" onclick="showMenu()">
+
+        ☰
+
+    </div>
+
+</nav>
+
+
+
+<script>
+
+function showMenu(){
+
+    let navLinks =
+    document.getElementById("navLinks");
+
+    navLinks.classList.toggle("active");
+
+}
+
+</script>
+
+</body>
+
+</html>
